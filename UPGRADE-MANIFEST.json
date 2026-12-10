@@ -1,0 +1,209 @@
+{
+  "format": "wapkerpac-upgrade-manifest-v1",
+  "prepared_date": "2026-10-19",
+  "base_archive_name": "WapkerPac-main_2.zip",
+  "base_archive_sha256": "14d713f2e36403b71890ef482627bc083dd0c6982580e727fec5592f0dbd04ce",
+  "base_regular_files": 749,
+  "base_commit_in_supplied_docs": "83fb231c09dda6e844959113adbc5c9240719452",
+  "base_commit_note": "Historical supplied-doc reference; not verified against target local checkout. Compare file hashes and merge newer work.",
+  "archive_root": "WapkerPac-main",
+  "upgrade": "Spot UV / Foil surface pipeline v1, pending local browser acceptance",
+  "checks": "docs/verification/upgrade-spot-uv-foil/checks.json",
+  "handoff": "CODEX-UPGRADE-PROMPT-TH.md",
+  "unchanged_source_files": 737,
+  "changed_or_new_files": 27,
+  "deleted_files": [],
+  "files": [
+    {
+      "path": "CODEX-UPGRADE-PROMPT-TH.md",
+      "action": "new",
+      "baseline_sha256": null,
+      "upgraded_sha256": "0d2b5c8cb886eaa79e4e4afaf6536923f1d953c18cc3f46c001f4a0354f646ad",
+      "size_bytes": 20101
+    },
+    {
+      "path": "UPGRADE-README-TH.md",
+      "action": "new",
+      "baseline_sha256": null,
+      "upgraded_sha256": "429154523cce4e3497af96acd92e616eade92dea50defc4a73cff705ca2708e8",
+      "size_bytes": 4087
+    },
+    {
+      "path": "app/components/finish-mask-notice.tsx",
+      "action": "modified",
+      "baseline_sha256": "6a672967ee43aecc439cfe53d62b89dafd26bcca190f589785c15fe8f7fb4053",
+      "upgraded_sha256": "3c38882558fc77ac063f79b3d4077ffbea062d34f8c4f932a5ea3622abeccb61",
+      "size_bytes": 1920
+    },
+    {
+      "path": "app/components/folding-view.tsx",
+      "action": "modified",
+      "baseline_sha256": "ca7b83fd17ed3ab3ca0329db5c5f8d19fe0df8d21e6c9baeb2a3e01cf6071fbf",
+      "upgraded_sha256": "d6d97c5fa24191fd9d6fa4d3ff916cc4df716f95f910ac6f792f902a3bab9894",
+      "size_bytes": 20287
+    },
+    {
+      "path": "app/components/mesh-preview.tsx",
+      "action": "modified",
+      "baseline_sha256": "37cb25ae0d142435c0c3f66ee3df16e7b14d7e4277065501c2c00d94a3101fb7",
+      "upgraded_sha256": "74ce2160ea3e96c02b0ccade7387a92ee6350cc10c485b5608b0933b46b98efd",
+      "size_bytes": 22770
+    },
+    {
+      "path": "docs/exec-plans/major-upgrade.md",
+      "action": "modified",
+      "baseline_sha256": "77f78690f8cfe9a104255b3aa8a26abff017d05a4195fc22a244a48576dd3157",
+      "upgraded_sha256": "4610cf44dcbb3ec2805bb1f3e7ffc52fa846be51b4da54ab76760e381811c452",
+      "size_bytes": 15612
+    },
+    {
+      "path": "docs/finishes-surface-v1.md",
+      "action": "new",
+      "baseline_sha256": null,
+      "upgraded_sha256": "018d519b0848c216482af408cd08097a2a466f4ab759273f7f3b00f2f7df5f15",
+      "size_bytes": 6687
+    },
+    {
+      "path": "docs/verification/major-upgrade.md",
+      "action": "modified",
+      "baseline_sha256": "191e93ce909cc5a2235cf9fa0d6fa85b09d1ea55b8765176c249eb1aebbaf3ae",
+      "upgraded_sha256": "9df18e808da362475f74c16f755f0f6d2dd62259ce84c2d96992c7e786e0e4b5",
+      "size_bytes": 26566
+    },
+    {
+      "path": "docs/verification/upgrade-spot-uv-foil/baseline.log",
+      "action": "new",
+      "baseline_sha256": null,
+      "upgraded_sha256": "8b606e67eed1100270212a52216ed09c8e983b1e127be4ac7e683264bd1d69f5",
+      "size_bytes": 18751
+    },
+    {
+      "path": "docs/verification/upgrade-spot-uv-foil/build.log",
+      "action": "new",
+      "baseline_sha256": null,
+      "upgraded_sha256": "bc941621da6aada595f97b6981c6944f644d9380220c639b94963fb34f260398",
+      "size_bytes": 2341
+    },
+    {
+      "path": "docs/verification/upgrade-spot-uv-foil/checks.json",
+      "action": "new",
+      "baseline_sha256": null,
+      "upgraded_sha256": "605be6e3ec5dfec774e1fa823ab9a678636fc0f1a7eb87bff561bae1683a2c44",
+      "size_bytes": 1196
+    },
+    {
+      "path": "docs/verification/upgrade-spot-uv-foil/e2e-discovery.log",
+      "action": "new",
+      "baseline_sha256": null,
+      "upgraded_sha256": "c626c1f624d69563c59c7144434d1fe4dbff08ea64e44c21f1e758f7b219c486",
+      "size_bytes": 4874
+    },
+    {
+      "path": "docs/verification/upgrade-spot-uv-foil/lint.log",
+      "action": "new",
+      "baseline_sha256": null,
+      "upgraded_sha256": "a9867fd700c8e0d644f1cf09f3a7cfcfbcc77c68b829d8d30b4a9ce14ac61143",
+      "size_bytes": 466
+    },
+    {
+      "path": "docs/verification/upgrade-spot-uv-foil/typecheck.log",
+      "action": "new",
+      "baseline_sha256": null,
+      "upgraded_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "docs/verification/upgrade-spot-uv-foil/unit.log",
+      "action": "new",
+      "baseline_sha256": null,
+      "upgraded_sha256": "41fd76002726939cc637d03f264916bbda257769267e765545c917e3a48efa88",
+      "size_bytes": 20392
+    },
+    {
+      "path": "eslint.config.mjs",
+      "action": "modified",
+      "baseline_sha256": "5c697206f302dadc0c8b7b2f7a707257dab15129a2149872b0f84ea1ac17d263",
+      "upgraded_sha256": "4a72881a151dfde3872fc35358dd5f0441a7f7abde77afc0206d70f151ceddbc",
+      "size_bytes": 356
+    },
+    {
+      "path": "packages/artwork/src/index.ts",
+      "action": "modified",
+      "baseline_sha256": "bb6c564fede75db77bda1d79e42e3b69b783e034003103713b141fd4d5aeac95",
+      "upgraded_sha256": "865c92aebce243c528cfae1bbb365e1a7e3858668d5b3a375f902ce98093b0e9",
+      "size_bytes": 4688
+    },
+    {
+      "path": "packages/export/src/artwork-proof.ts",
+      "action": "modified",
+      "baseline_sha256": "08f6ffbd8e3858e2b2acd95a3ccea0af1f84a8430399decbb90d40ed172843a0",
+      "upgraded_sha256": "8d3ade139b65fbac37a914361596894f31c692de3f4f0ca90b185dfdaedea281",
+      "size_bytes": 1920
+    },
+    {
+      "path": "packages/export/src/glb.ts",
+      "action": "modified",
+      "baseline_sha256": "bfb2e598f630fe37e54abc305b9ba51c80346a9f828abb52702968c5ffafdf3f",
+      "upgraded_sha256": "78d122da095ecef1bed0723533fd9c8d6395e5e7c2bde403cd85edc5e00b996d",
+      "size_bytes": 5252
+    },
+    {
+      "path": "packages/export/src/png.ts",
+      "action": "modified",
+      "baseline_sha256": "18a6ede890ce6da393a630944c5882b93c66ddba469bacccae27380ba5959fa5",
+      "upgraded_sha256": "86b31c3cf95d589735a5aedc2fb62e7542e018a5a1e57580ccb76e2ff6c2b01e",
+      "size_bytes": 7236
+    },
+    {
+      "path": "packages/export/src/svg.ts",
+      "action": "modified",
+      "baseline_sha256": "fed170b2bc496ba6f046b475fca4700b2416ba833c6d0627ffb334b7b4766ac7",
+      "upgraded_sha256": "49f2d4d8e1ae2c7caf67d4f3ff3f3eae6f49fc5cecdd2693774be751fe1f1dac",
+      "size_bytes": 4579
+    },
+    {
+      "path": "packages/finishes/src/browser.ts",
+      "action": "new",
+      "baseline_sha256": null,
+      "upgraded_sha256": "6c1c7a4aa638897b62a482dbe1e024693c22419568d91c47984708b2cff8dd59",
+      "size_bytes": 2388
+    },
+    {
+      "path": "packages/finishes/src/index.ts",
+      "action": "new",
+      "baseline_sha256": null,
+      "upgraded_sha256": "44d0bb44aa041d4a5a40cf7b11e722c950d4680c14fcf4c5b062f92c96e7bbbd",
+      "size_bytes": 10173
+    },
+    {
+      "path": "packages/finishes/src/three.ts",
+      "action": "new",
+      "baseline_sha256": null,
+      "upgraded_sha256": "7d4870a38de010aaa128cad1a510beea0ffa1586d1026dcb580c8ac3353650ba",
+      "size_bytes": 2386
+    },
+    {
+      "path": "packages/packaging-format/src/finishes.ts",
+      "action": "modified",
+      "baseline_sha256": "85c954d5b68d18baca6e55cad9b02b8838a2aeadf89865e6915b0b12c418bdd6",
+      "upgraded_sha256": "50fa52634f6874aaad85ce2a4a42ae2828d4200fe87954e04ab49bad7d7984aa",
+      "size_bytes": 7127
+    },
+    {
+      "path": "tests/e2e/finish-rendering.spec.ts",
+      "action": "new",
+      "baseline_sha256": null,
+      "upgraded_sha256": "a24d697836d723378f8150e09608caaa6c8a062cc3e515975b6cac11709e6f45",
+      "size_bytes": 9213
+    },
+    {
+      "path": "tests/finish-rendering.test.ts",
+      "action": "new",
+      "baseline_sha256": null,
+      "upgraded_sha256": "37bbaef0a06468efd84f0abff11a3f129228b019f6b1f16d082f4d03b4fc2149",
+      "size_bytes": 13690
+    }
+  ],
+  "self_hash_note": "This manifest is intentionally excluded from its own file list.",
+  "apply_policy": "Apply changed files whose baseline hashes match. Review/merge conflicts with newer checkout. No wholesale overwrite, reset, deletion, environment/database/upload/dependency replacement or remote publication."
+}

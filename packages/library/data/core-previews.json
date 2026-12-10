@@ -1,0 +1,44 @@
+{
+  "template:rsc:v3": {
+    "key": "123d90d3",
+    "closed": "/previews/core/regular-slotted-carton-123d90d3-closed.webp",
+    "open": "/previews/core/regular-slotted-carton-123d90d3-open.webp",
+    "revision": "core-studio-2",
+    "source": "WapkerPac OPD / MeshPreview / studio lighting; no generated or third-party box image"
+  },
+  "template:mailer:v2": {
+    "key": "3c192bf3",
+    "closed": "/previews/core/mailer-box-3c192bf3-closed.webp",
+    "open": "/previews/core/mailer-box-3c192bf3-open.webp",
+    "revision": "core-studio-2",
+    "source": "WapkerPac OPD / MeshPreview / studio lighting; no generated or third-party box image"
+  },
+  "template:straight-tuck:v2": {
+    "key": "843bbfa8",
+    "closed": "/previews/core/straight-tuck-end-843bbfa8-closed.webp",
+    "open": "/previews/core/straight-tuck-end-843bbfa8-open.webp",
+    "revision": "core-studio-2",
+    "source": "WapkerPac OPD / MeshPreview / studio lighting; no generated or third-party box image"
+  },
+  "template:reverse-tuck:v2": {
+    "key": "cd28cf0e",
+    "closed": "/previews/core/reverse-tuck-end-cd28cf0e-closed.webp",
+    "open": "/previews/core/reverse-tuck-end-cd28cf0e-open.webp",
+    "revision": "core-studio-2",
+    "source": "WapkerPac OPD / MeshPreview / studio lighting; no generated or third-party box image"
+  },
+  "template:tray:v2": {
+    "key": "bdb497ce",
+    "closed": "/previews/core/simple-tray-bdb497ce-closed.webp",
+    "open": "/previews/core/simple-tray-bdb497ce-open.webp",
+    "revision": "core-studio-2",
+    "source": "WapkerPac OPD / MeshPreview / studio lighting; no generated or third-party box image"
+  },
+  "template:studio:book-wrap:v2": {
+    "key": "e8317ef6",
+    "closed": "/previews/core/book-wrap-e8317ef6-closed.webp",
+    "open": "/previews/core/book-wrap-e8317ef6-open.webp",
+    "revision": "core-studio-2",
+    "source": "WapkerPac OPD / MeshPreview / studio lighting; no generated or third-party box image"
+  }
+}

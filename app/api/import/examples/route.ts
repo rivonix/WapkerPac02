@@ -1,0 +1,2 @@
+import {importExample} from '@/packages/import-svg/src/example';
+export async function GET(request:Request){const format=new URL(request.url).searchParams.get('format')??'svg';if(format!=='svg'&&format!=='dxf')return Response.json({error:'Choose SVG or DXF'},{status:400});const {content}=importExample(format);return new Response(content,{headers:{'Content-Type':format==='svg'?'image/svg+xml':'application/dxf','Content-Disposition':`attachment; filename="wapkerpac-mailer-example-1to1.${format}"`,'Cache-Control':'public, max-age=3600','X-Content-Type-Options':'nosniff'}});}

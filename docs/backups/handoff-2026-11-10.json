@@ -1,0 +1,76 @@
+{
+  "format": "wapkerpac-handoff-receipt",
+  "version": 1,
+  "date": "2026-11-10",
+  "repository": "rivonix/WapkerPac",
+  "visibilityVerified": "private",
+  "branch": "main",
+  "sourceRef": "refs/tags/handoff-2026-11-10",
+  "releaseUrl": "https://github.com/rivonix/WapkerPac/releases/tag/handoff-2026-11-10",
+  "priorCommit": "6a4284e514411974faf29f9fd7a3c8d0c5dd5eaa",
+  "localState": {
+    "projects": 0,
+    "projectVersions": 0,
+    "assetRows": 0,
+    "r2Objects": 189,
+    "r2BlobFiles": 189,
+    "sqliteIntegrity": "ok",
+    "archiveHashAndIntegrityVerification": true,
+    "historyLimit": "Native snapshot preserves existing rows (currently zero); app JSON is latest-only.",
+    "applicationRestoreOfNonemptyWorkspaceTested": false
+  },
+  "verification": {
+    "handoffRerun": {
+      "unitPassed": 307,
+      "unitTotal": 307,
+      "typecheck": "pass",
+      "build": "pass",
+      "lintErrors": 0,
+      "lintWarnings": 3
+    },
+    "priorEngineering": {
+      "matrixPassed": 54,
+      "matrixTotal": 54,
+      "fullBrowserPassed": 76,
+      "fullBrowserTotal": 78,
+      "obsoleteCountExpectationsCorrected": 2,
+      "finalRelatedBrowserPassed": 16,
+      "finalRelatedBrowserTotal": 16,
+      "secondFullBrowserRun": false
+    },
+    "physicalApprovals": 0
+  },
+  "assets": [
+    {
+      "name": "WapkerPac-Workspace-2026-11-10.json",
+      "bytes": 171,
+      "sha256": "b82b86f24afade5f1d4294376a480b837f4bd48e5957739702eb689e6e09ff4b"
+    },
+    {
+      "name": "WapkerPac-Local-State-2026-11-10-v1.zip",
+      "bytes": 5544452,
+      "sha256": "c6c7787786aee6cfdadb79893957c62c7736ad3ea1864d50f7b5291f8e25d5fd"
+    },
+    {
+      "name": "WapkerPac-Research-And-Verification-2026-11-10.zip",
+      "bytes": 6807287,
+      "sha256": "201a3b829ed419aff462bbb0f4c9f8b9ebfd5d4c51255d5c15dd3644e6b97c6c"
+    },
+    {
+      "name": "WapkerPac-Core-Six-Prototype-Kit-2026-11-09.zip",
+      "bytes": 273002,
+      "sha256": "531ea6ea0e90e9b4f4a34ceed1a96e101f207b55a122c12d933ea48f45e0e694"
+    }
+  ],
+  "additionalReleaseAssets": [
+    "WapkerPac-Source-History-2026-11-10.bundle (source history; hash in release SHA256SUMS.txt)",
+    "SHA256SUMS.txt"
+  ],
+  "excludes": [
+    "credentials, tokens, environment values and private keys",
+    "vendor installers, proprietary program archives and dependencies",
+    "cloud D1/R2, other machines, browser storage and unsaved editor changes",
+    "verbatim chat transcript"
+  ],
+  "note": "Publication and CI status must be checked against the remote tag/commit. This file is an inventory, not a claim that an upload already happened."
+}

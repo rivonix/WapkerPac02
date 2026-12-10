@@ -1,0 +1,18 @@
+{
+  "handoff_date": "2026-10-20",
+  "baseline_commit": "04c0f350accf88759dcf8930bc0990816b853816",
+  "input_zip_sha256": "92eca6944ddd416950c71cb4ae333d4bfb08cbad543e4ac15a4fc98fe6a00d6f",
+  "environment": { "platform": "windows", "node": "24.13.0", "pnpm": "11.25.0", "three": "0.180.0", "playwright": "1.62.1" },
+  "unit": { "run": 221, "pass": 221, "fail": 0, "skip": 0, "cancelled": 0 },
+  "typecheck": { "exit_code": 0 },
+  "lint": { "exit_code": 0, "errors": 0, "existing_warnings": 1 },
+  "build": { "exit_code": 0, "advisories": ["large client chunk", "incomplete static route classification"] },
+  "e2e": { "run": 44, "pass": 44, "fail": 0, "skip": 0, "flaky": 0, "retries": 0, "start_utc": "2026-10-19T16:41:16.873Z", "duration_ms": 675570.609, "report": "work/upgrade2-e2e-final.json" },
+  "earlier_attempts": { "targeted_first": { "run": 7, "pass": 5, "fail": 2 }, "extended_first": { "run": 4, "pass": 3, "fail": 1 }, "full_attempt_one": { "completed": 15, "pass": 14, "fail": 1, "interrupted": true }, "full_attempt_two": { "completed": 33, "pass": 31, "fail": 2, "interrupted": true }, "final_ui_targeted": { "run": 3, "pass": 3, "fail": 0 } },
+  "three_layer_observation": { "reload_to_ready_ms": 5926, "baked_pixels": 4188056, "map_bytes_before_mipmaps": 50256672, "peak_memory_measured": false },
+  "video": { "container": "mp4", "bytes": 274186, "width": 1280, "height": 720, "decoded_frames_checked": 2 },
+  "dependency_changes": false,
+  "database_migration": false,
+  "remote_writes": false,
+  "physical_manufacturing_certification": false
+}

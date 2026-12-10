@@ -1,0 +1,1413 @@
+{
+  "date": "2026-10-12",
+  "catalogCount": 501,
+  "linkedExtensions": {
+    ".dll": 501
+  },
+  "targetCount": 50,
+  "readyToCreateAdded": 0,
+  "selectionBasis": "Metadata-based implementation priority only, not recovered geometry or assembly qualification.",
+  "requirements": [
+    "Original cut/crease vectors with units and nominal dimensions",
+    "Panel polygons, parent-child hinge graph and inward/outward directions",
+    "Assembly steps including glue/tuck/lock mechanisms",
+    "Size-range and board-thickness checks plus physical assembly samples"
+  ],
+  "records": [
+    {
+      "sourceId": "legacy:packlib-v8:18262",
+      "nodeId": 18262,
+      "name": "F_0200",
+      "slug": "packlib-f-0200-18262",
+      "path": "Root / FEFCO / 0200 / F200",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18262.webp",
+      "documents": [
+        {
+          "documentId": 12311,
+          "name": "F_0200",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18263,
+          "name": "F_0200 3D",
+          "extension": ".pdf"
+        },
+        {
+          "nodeId": 18264,
+          "name": "F_0200 doc",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18266",
+      "nodeId": 18266,
+      "name": "F_0201",
+      "slug": "packlib-f-0201-18266",
+      "path": "Root / FEFCO / 0200 / F201",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18266.webp",
+      "documents": [
+        {
+          "documentId": 12314,
+          "name": "F_0201",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18267,
+          "name": "F_0201 3D",
+          "extension": ".pdf"
+        },
+        {
+          "nodeId": 18268,
+          "name": "F_0201 doc",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18270",
+      "nodeId": 18270,
+      "name": "F_0202",
+      "slug": "packlib-f-0202-18270",
+      "path": "Root / FEFCO / 0200 / F202",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18270.webp",
+      "documents": [
+        {
+          "documentId": 12317,
+          "name": "F_0202",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18271,
+          "name": "F_0202 3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18273",
+      "nodeId": 18273,
+      "name": "F_0203",
+      "slug": "packlib-f-0203-18273",
+      "path": "Root / FEFCO / 0200 / F203",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18273.webp",
+      "documents": [
+        {
+          "documentId": 12319,
+          "name": "F_0203",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18274,
+          "name": "F_0203 3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18276",
+      "nodeId": 18276,
+      "name": "F_0204",
+      "slug": "packlib-f-0204-18276",
+      "path": "Root / FEFCO / 0200 / F204",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18276.webp",
+      "documents": [
+        {
+          "documentId": 12321,
+          "name": "F_0204",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18277,
+          "name": "F_0204 3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18279",
+      "nodeId": 18279,
+      "name": "F_0205",
+      "slug": "packlib-f-0205-18279",
+      "path": "Root / FEFCO / 0200 / F205",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18279.webp",
+      "documents": [
+        {
+          "documentId": 12323,
+          "name": "F_0205",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18280,
+          "name": "F_0205 3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18282",
+      "nodeId": 18282,
+      "name": "F_0206",
+      "slug": "packlib-f-0206-18282",
+      "path": "Root / FEFCO / 0200 / F206",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18282.webp",
+      "documents": [
+        {
+          "documentId": 12325,
+          "name": "F_0206",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18283,
+          "name": "F_0206 3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18285",
+      "nodeId": 18285,
+      "name": "F_0207_Style1",
+      "slug": "packlib-f-0207-style1-18285",
+      "path": "Root / FEFCO / 0200 / F207",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18285.webp",
+      "documents": [
+        {
+          "documentId": 12327,
+          "name": "F_0207_Style1",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18286,
+          "name": "F_0207_Style1_3D",
+          "extension": ".pdf"
+        },
+        {
+          "nodeId": 18287,
+          "name": "F_0207_Style2",
+          "extension": ".dll"
+        },
+        {
+          "nodeId": 18288,
+          "name": "F_0207_Style2_3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18287",
+      "nodeId": 18287,
+      "name": "F_0207_Style2",
+      "slug": "packlib-f-0207-style2-18287",
+      "path": "Root / FEFCO / 0200 / F207",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18287.webp",
+      "documents": [
+        {
+          "documentId": 12329,
+          "name": "F_0207_Style2",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18285,
+          "name": "F_0207_Style1",
+          "extension": ".dll"
+        },
+        {
+          "nodeId": 18286,
+          "name": "F_0207_Style1_3D",
+          "extension": ".pdf"
+        },
+        {
+          "nodeId": 18288,
+          "name": "F_0207_Style2_3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18290",
+      "nodeId": 18290,
+      "name": "F_0208",
+      "slug": "packlib-f-0208-18290",
+      "path": "Root / FEFCO / 0200 / F208",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18290.webp",
+      "documents": [
+        {
+          "documentId": 12331,
+          "name": "F_0208",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18291,
+          "name": "F_0208 3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18293",
+      "nodeId": 18293,
+      "name": "F_0209",
+      "slug": "packlib-f-0209-18293",
+      "path": "Root / FEFCO / 0200 / F209",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18293.webp",
+      "documents": [
+        {
+          "documentId": 12333,
+          "name": "F_0209",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18294,
+          "name": "F_0209 3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18296",
+      "nodeId": 18296,
+      "name": "F_0210",
+      "slug": "packlib-f-0210-18296",
+      "path": "Root / FEFCO / 0200 / F210",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18296.webp",
+      "documents": [
+        {
+          "documentId": 12335,
+          "name": "F_0210",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18297,
+          "name": "F_0210 3D",
+          "extension": ".pdf"
+        },
+        {
+          "nodeId": 18298,
+          "name": "F_0210 doc",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18300",
+      "nodeId": 18300,
+      "name": "F_0211",
+      "slug": "packlib-f-0211-18300",
+      "path": "Root / FEFCO / 0200 / F211",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18300.webp",
+      "documents": [
+        {
+          "documentId": 12338,
+          "name": "F_0211",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18301,
+          "name": "F_0211 3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18303",
+      "nodeId": 18303,
+      "name": "F_0212",
+      "slug": "packlib-f-0212-18303",
+      "path": "Root / FEFCO / 0200 / F212",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18303.webp",
+      "documents": [
+        {
+          "documentId": 12340,
+          "name": "F_0212",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18304,
+          "name": "F_0212 3D",
+          "extension": ".pdf"
+        },
+        {
+          "nodeId": 18305,
+          "name": "F_0212 doc",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18307",
+      "nodeId": 18307,
+      "name": "F_0214",
+      "slug": "packlib-f-0214-18307",
+      "path": "Root / FEFCO / 0200 / F214",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18307.webp",
+      "documents": [
+        {
+          "documentId": 12343,
+          "name": "F_0214",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18308,
+          "name": "F_0214 3D",
+          "extension": ".pdf"
+        },
+        {
+          "nodeId": 18309,
+          "name": "F_0214_doc",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18311",
+      "nodeId": 18311,
+      "name": "F_0215",
+      "slug": "packlib-f-0215-18311",
+      "path": "Root / FEFCO / 0200 / F215",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18311.webp",
+      "documents": [
+        {
+          "documentId": 12346,
+          "name": "F_0215",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18312,
+          "name": "F_0215 3D",
+          "extension": ".pdf"
+        },
+        {
+          "nodeId": 18313,
+          "name": "F_0215 doc",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18315",
+      "nodeId": 18315,
+      "name": "F_0216",
+      "slug": "packlib-f-0216-18315",
+      "path": "Root / FEFCO / 0200 / F216",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18315.webp",
+      "documents": [
+        {
+          "documentId": 12349,
+          "name": "F_0216",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18316,
+          "name": "F_0216 3D",
+          "extension": ".pdf"
+        },
+        {
+          "nodeId": 18317,
+          "name": "F_0216 doc",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18319",
+      "nodeId": 18319,
+      "name": "F_0217_Style1",
+      "slug": "packlib-f-0217-style1-18319",
+      "path": "Root / FEFCO / 0200 / F217",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18319.webp",
+      "documents": [
+        {
+          "documentId": 12352,
+          "name": "F_0217_Style1",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18320,
+          "name": "F_0217_Style1_3D",
+          "extension": ".pdf"
+        },
+        {
+          "nodeId": 18321,
+          "name": "F_0217_Style2",
+          "extension": ".dll"
+        },
+        {
+          "nodeId": 18322,
+          "name": "F_0217_Style2_3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18321",
+      "nodeId": 18321,
+      "name": "F_0217_Style2",
+      "slug": "packlib-f-0217-style2-18321",
+      "path": "Root / FEFCO / 0200 / F217",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18321.webp",
+      "documents": [
+        {
+          "documentId": 12354,
+          "name": "F_0217_Style2",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18319,
+          "name": "F_0217_Style1",
+          "extension": ".dll"
+        },
+        {
+          "nodeId": 18320,
+          "name": "F_0217_Style1_3D",
+          "extension": ".pdf"
+        },
+        {
+          "nodeId": 18322,
+          "name": "F_0217_Style2_3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18326",
+      "nodeId": 18326,
+      "name": "F_0225",
+      "slug": "packlib-f-0225-18326",
+      "path": "Root / FEFCO / 0200 / F225",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18326.webp",
+      "documents": [
+        {
+          "documentId": 12357,
+          "name": "F_0225",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18327,
+          "name": "F_0225 3D",
+          "extension": ".pdf"
+        },
+        {
+          "nodeId": 18328,
+          "name": "F_0225_doc",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18330",
+      "nodeId": 18330,
+      "name": "F_0226",
+      "slug": "packlib-f-0226-18330",
+      "path": "Root / FEFCO / 0200 / F226",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18330.webp",
+      "documents": [
+        {
+          "documentId": 12360,
+          "name": "F_0226",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18331,
+          "name": "F_0226 3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18333",
+      "nodeId": 18333,
+      "name": "F_0227",
+      "slug": "packlib-f-0227-18333",
+      "path": "Root / FEFCO / 0200 / F227",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18333.webp",
+      "documents": [
+        {
+          "documentId": 12362,
+          "name": "F_0227",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18334,
+          "name": "F_0227_3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18336",
+      "nodeId": 18336,
+      "name": "F_0228",
+      "slug": "packlib-f-0228-18336",
+      "path": "Root / FEFCO / 0200 / F228",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18336.webp",
+      "documents": [
+        {
+          "documentId": 12364,
+          "name": "F_0228",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18337,
+          "name": "F_0228 3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18339",
+      "nodeId": 18339,
+      "name": "F_0229",
+      "slug": "packlib-f-0229-18339",
+      "path": "Root / FEFCO / 0200 / F229",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18339.webp",
+      "documents": [
+        {
+          "documentId": 12366,
+          "name": "F_0229",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18340,
+          "name": "F_0229 3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18342",
+      "nodeId": 18342,
+      "name": "F_0230",
+      "slug": "packlib-f-0230-18342",
+      "path": "Root / FEFCO / 0200 / F230",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18342.webp",
+      "documents": [
+        {
+          "documentId": 12368,
+          "name": "F_0230",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18343,
+          "name": "F_0230 3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18345",
+      "nodeId": 18345,
+      "name": "F_0231",
+      "slug": "packlib-f-0231-18345",
+      "path": "Root / FEFCO / 0200 / F231",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18345.webp",
+      "documents": [
+        {
+          "documentId": 12370,
+          "name": "F_0231",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18346,
+          "name": "F_0231 3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18349",
+      "nodeId": 18349,
+      "name": "F_0300",
+      "slug": "packlib-f-0300-18349",
+      "path": "Root / FEFCO / 0300 / F300",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18349.webp",
+      "documents": [
+        {
+          "documentId": 12372,
+          "name": "F_0300",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18350,
+          "name": "F_0300_3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18352",
+      "nodeId": 18352,
+      "name": "F_0301",
+      "slug": "packlib-f-0301-18352",
+      "path": "Root / FEFCO / 0300 / F301",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18352.webp",
+      "documents": [
+        {
+          "documentId": 12374,
+          "name": "F_0301",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18353,
+          "name": "F_0301_3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18355",
+      "nodeId": 18355,
+      "name": "F_0302",
+      "slug": "packlib-f-0302-18355",
+      "path": "Root / FEFCO / 0300 / F302",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18355.webp",
+      "documents": [
+        {
+          "documentId": 12376,
+          "name": "F_0302",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18356,
+          "name": "F302 3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18358",
+      "nodeId": 18358,
+      "name": "F_0303",
+      "slug": "packlib-f-0303-18358",
+      "path": "Root / FEFCO / 0300 / F303",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18358.webp",
+      "documents": [
+        {
+          "documentId": 12378,
+          "name": "F_0303",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18359,
+          "name": "F_0303_3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18361",
+      "nodeId": 18361,
+      "name": "F_0304",
+      "slug": "packlib-f-0304-18361",
+      "path": "Root / FEFCO / 0300 / F304",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18361.webp",
+      "documents": [
+        {
+          "documentId": 12380,
+          "name": "F_0304",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18362,
+          "name": "F_0304_3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18364",
+      "nodeId": 18364,
+      "name": "F_0306",
+      "slug": "packlib-f-0306-18364",
+      "path": "Root / FEFCO / 0300 / F306",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18364.webp",
+      "documents": [
+        {
+          "documentId": 12382,
+          "name": "F_0306",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18365,
+          "name": "F_0306_3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18370",
+      "nodeId": 18370,
+      "name": "F_0308",
+      "slug": "packlib-f-0308-18370",
+      "path": "Root / FEFCO / 0300 / F308",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18370.webp",
+      "documents": [
+        {
+          "documentId": 12386,
+          "name": "F_0308",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18371,
+          "name": "F308 3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18373",
+      "nodeId": 18373,
+      "name": "F_0309",
+      "slug": "packlib-f-0309-18373",
+      "path": "Root / FEFCO / 0300 / F309",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18373.webp",
+      "documents": [
+        {
+          "documentId": 12388,
+          "name": "F_0309",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18374,
+          "name": "F309 3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18376",
+      "nodeId": 18376,
+      "name": "F_0310",
+      "slug": "packlib-f-0310-18376",
+      "path": "Root / FEFCO / 0300 / F310",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18376.webp",
+      "documents": [
+        {
+          "documentId": 12390,
+          "name": "F_0310",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18377,
+          "name": "F310 3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18379",
+      "nodeId": 18379,
+      "name": "F_0312",
+      "slug": "packlib-f-0312-18379",
+      "path": "Root / FEFCO / 0300 / F312",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18379.webp",
+      "documents": [
+        {
+          "documentId": 12392,
+          "name": "F_0312",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18380,
+          "name": "F312 3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18382",
+      "nodeId": 18382,
+      "name": "F_0313",
+      "slug": "packlib-f-0313-18382",
+      "path": "Root / FEFCO / 0300 / F313",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18382.webp",
+      "documents": [
+        {
+          "documentId": 12394,
+          "name": "F_0313",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18383,
+          "name": "F313 3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18385",
+      "nodeId": 18385,
+      "name": "F_0314",
+      "slug": "packlib-f-0314-18385",
+      "path": "Root / FEFCO / 0300 / F314",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18385.webp",
+      "documents": [
+        {
+          "documentId": 12396,
+          "name": "F_0314",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18386,
+          "name": "F314 3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18388",
+      "nodeId": 18388,
+      "name": "F_0320",
+      "slug": "packlib-f-0320-18388",
+      "path": "Root / FEFCO / 0300 / F320",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18388.webp",
+      "documents": [
+        {
+          "documentId": 12398,
+          "name": "F_0320",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18389,
+          "name": "F320 3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18391",
+      "nodeId": 18391,
+      "name": "F_0321",
+      "slug": "packlib-f-0321-18391",
+      "path": "Root / FEFCO / 0300 / F321",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18391.webp",
+      "documents": [
+        {
+          "documentId": 12400,
+          "name": "F_0321",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18392,
+          "name": "F321 3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18417",
+      "nodeId": 18417,
+      "name": "F_0400",
+      "slug": "packlib-f-0400-18417",
+      "path": "Root / FEFCO / 0400 / F400",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18417.webp",
+      "documents": [
+        {
+          "documentId": 12416,
+          "name": "F_0400",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18418,
+          "name": "F_0400 3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18420",
+      "nodeId": 18420,
+      "name": "F_0401",
+      "slug": "packlib-f-0401-18420",
+      "path": "Root / FEFCO / 0400 / F401",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18420.webp",
+      "documents": [
+        {
+          "documentId": 12418,
+          "name": "F_0401",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18421,
+          "name": "F_0401_3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18423",
+      "nodeId": 18423,
+      "name": "F_0402",
+      "slug": "packlib-f-0402-18423",
+      "path": "Root / FEFCO / 0400 / F402",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18423.webp",
+      "documents": [
+        {
+          "documentId": 12420,
+          "name": "F_0402",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18424,
+          "name": "F_0402_3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18426",
+      "nodeId": 18426,
+      "name": "F_0403",
+      "slug": "packlib-f-0403-18426",
+      "path": "Root / FEFCO / 0400 / F403",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18426.webp",
+      "documents": [
+        {
+          "documentId": 12422,
+          "name": "F_0403",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18427,
+          "name": "F_0403_3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18429",
+      "nodeId": 18429,
+      "name": "F_0404",
+      "slug": "packlib-f-0404-18429",
+      "path": "Root / FEFCO / 0400 / F404",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18429.webp",
+      "documents": [
+        {
+          "documentId": 12424,
+          "name": "F_0404",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18430,
+          "name": "F_0404_3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18432",
+      "nodeId": 18432,
+      "name": "F_0405",
+      "slug": "packlib-f-0405-18432",
+      "path": "Root / FEFCO / 0400 / F405",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18432.webp",
+      "documents": [
+        {
+          "documentId": 12426,
+          "name": "F_0405",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18433,
+          "name": "F_0405 3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18435",
+      "nodeId": 18435,
+      "name": "F_0406",
+      "slug": "packlib-f-0406-18435",
+      "path": "Root / FEFCO / 0400 / F406",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18435.webp",
+      "documents": [
+        {
+          "documentId": 12428,
+          "name": "F_0406",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18436,
+          "name": "F_0406_3D",
+          "extension": ".pdf"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18439",
+      "nodeId": 18439,
+      "name": "F_0409_v1",
+      "slug": "packlib-f-0409-v1-18439",
+      "path": "Root / FEFCO / 0400 / F409",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18439.webp",
+      "documents": [
+        {
+          "documentId": 12431,
+          "name": "F_0409_v1",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18438,
+          "name": "F_0409_3D",
+          "extension": ".pdf"
+        },
+        {
+          "nodeId": 18440,
+          "name": "F_0409_v2",
+          "extension": ".dll"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18440",
+      "nodeId": 18440,
+      "name": "F_0409_v2",
+      "slug": "packlib-f-0409-v2-18440",
+      "path": "Root / FEFCO / 0400 / F409",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18440.webp",
+      "documents": [
+        {
+          "documentId": 12432,
+          "name": "F_0409_v2",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18438,
+          "name": "F_0409_3D",
+          "extension": ".pdf"
+        },
+        {
+          "nodeId": 18439,
+          "name": "F_0409_v1",
+          "extension": ".dll"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    },
+    {
+      "sourceId": "legacy:packlib-v8:18443",
+      "nodeId": 18443,
+      "name": "F_0410_v1",
+      "slug": "packlib-f-0410-v1-18443",
+      "path": "Root / FEFCO / 0400 / F410",
+      "thumbnail": "/legacy-thumbnails/packlib-v8-18443.webp",
+      "documents": [
+        {
+          "documentId": 12434,
+          "name": "F_0410_v1",
+          "documentType": "Parametric component",
+          "extension": ".dll"
+        }
+      ],
+      "siblings": [
+        {
+          "nodeId": 18442,
+          "name": "F_0410_3D",
+          "extension": ".pdf"
+        },
+        {
+          "nodeId": 18444,
+          "name": "F_0410_v2",
+          "extension": ".dll"
+        }
+      ],
+      "status": "requires-vector-and-fold-evidence",
+      "readyToCreate": false,
+      "physicalAssemblyVerified": false
+    }
+  ]
+}

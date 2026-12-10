@@ -1,0 +1,10 @@
+import Link from 'next/link';
+import report from '@/packages/library/data/ready-audit-2026-10-12.json';
+import {AppHeader} from '@/app/components/app-header';
+export default function ReadyChecksPage(){return <main className="library-screen">
+ <AppHeader active="tools"/>
+ <section className="ready-checks"><span className="kicker">HISTORICAL ENGINEERING REPORT</span><h1>รายงานเดิม 22 รูปแบบ</h1><p>รายงานนี้เก็บผลตรวจในวันที่ระบุ ไม่ใช่สถานะปัจจุบันของคลัง 30 แบบ ให้ตรวจขนาดและกลไกปัจจุบันในหน้าตั้งค่ากล่องอีกครั้ง</p><p>ตรวจวันที่ {report.date} · {report.totalCases} ชุดขนาด · พับ {report.samples} จังหวะต่อชุด<br/>ขนาดเริ่มต้นผ่าน 22/22 แบบ · {report.failedCases} ชุดขนาดมีข้อพบ · ค่าพรีวิวเป็นจำนวนจริงครบ {report.finitePreviews}/{report.totalCases}</p>
+ <p className="collection-caution">ยังไม่มีแบบใดได้รับการรับรองพร้อมผลิตจากการตัดประกอบจริง ผลนี้ไม่ยืนยันกลไกล็อก ความแข็งแรง ความตรงตามรหัสมาตรฐาน หรือการพับทุกจังหวะแบบต่อเนื่อง Ready to Create หมายถึงสร้างโปรเจกต์ได้เท่านั้น</p>
+ <p>แต่ละแบบตรวจขนาดเริ่มต้น, 90 × 50 × 35, 600 × 360 × 240 และค่าต่ำสุด/สูงสุดของ L/W/H โดยเปลี่ยนทีละตัว พร้อมความหนาเริ่มต้น ผลชุดนี้ไม่ครอบคลุมทุกคู่ขนาด ขนาดที่แก้ในโปรเจกต์จะตรวจใหม่โดยอัตโนมัติ</p>
+ <div className="ready-audit-list">{report.rows.map(row=><article key={row.id}><h2>{row.name}</h2><p>L {row.size.length} × W {row.size.width} × H {row.size.height} mm · t {row.size.boardThickness} mm</p><p>✓ ขนาดเริ่มต้นผ่านการตรวจเรขาคณิต</p><strong>{row.assembly.label}</strong><ul>{row.assembly.notes.map(note=><li key={note}>{note}</li>)}</ul><details><summary>{row.failed.length?`${row.failed.length}/9 ชุดขนาดต้องตรวจแก้`:'9/9 ชุดขนาดผ่านการตรวจรูปทรง'}</summary><ul>{row.failed.map(failure=><li key={failure.case}>{failure.case}: L {failure.size.length} × W {failure.size.width} × H {failure.size.height} mm · {failure.codes.join(', ')}</li>)}</ul><p>ผ่านเชิงเรขาคณิต ≠ ผ่านการทดลองประกอบ/รับรองการผลิต</p></details><Link className="button-outline" href={`/library/${row.slug}`}>เปิดแบบและตรวจขนาดปัจจุบัน →</Link></article>)}</div>
+ </section></main>;}

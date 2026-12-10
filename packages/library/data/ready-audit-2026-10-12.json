@@ -1,0 +1,778 @@
+{
+  "date": "2026-10-12",
+  "samples": 51,
+  "totalCases": 198,
+  "failedCases": 20,
+  "finitePreviews": 198,
+  "rows": [
+    {
+      "id": "template:rsc:v2",
+      "slug": "regular-slotted-carton",
+      "name": "Regular Slotted Carton",
+      "defaults": true,
+      "size": {
+        "length": 400,
+        "width": 300,
+        "height": 250,
+        "boardThickness": 3,
+        "glueFlap": 35
+      },
+      "assembly": {
+        "productionCertified": false,
+        "simplifiedClosure": false,
+        "label": "ต้องทดลองประกอบ",
+        "notes": [
+          "ต้องติดกาวรอยต่อด้านข้างและยึดฝาด้วยเทป/กาวตามการประกอบจริง"
+        ]
+      },
+      "failed": [
+        {
+          "case": "small",
+          "size": {
+            "length": 90,
+            "width": 50,
+            "height": 35,
+            "boardThickness": 3,
+            "glueFlap": 35
+          },
+          "codes": [
+            "SURFACE_CROSSING"
+          ]
+        },
+        {
+          "case": "length min",
+          "size": {
+            "length": 40,
+            "width": 300,
+            "height": 250,
+            "boardThickness": 3,
+            "glueFlap": 35
+          },
+          "codes": [
+            "SURFACE_CROSSING"
+          ]
+        },
+        {
+          "case": "width max",
+          "size": {
+            "length": 400,
+            "width": 900,
+            "height": 250,
+            "boardThickness": 3,
+            "glueFlap": 35
+          },
+          "codes": [
+            "SURFACE_CROSSING"
+          ]
+        },
+        {
+          "case": "height min",
+          "size": {
+            "length": 400,
+            "width": 300,
+            "height": 20,
+            "boardThickness": 3,
+            "glueFlap": 35
+          },
+          "codes": [
+            "THICKNESS_RANGE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "template:mailer:v1",
+      "slug": "mailer-box",
+      "name": "Mailer Box",
+      "defaults": true,
+      "size": {
+        "length": 260,
+        "width": 180,
+        "height": 70,
+        "boardThickness": 2,
+        "glueFlap": 28
+      },
+      "assembly": {
+        "productionCertified": false,
+        "simplifiedClosure": false,
+        "label": "ต้องทดลองประกอบ",
+        "notes": []
+      },
+      "failed": []
+    },
+    {
+      "id": "template:straight-tuck:v1",
+      "slug": "straight-tuck-end",
+      "name": "Straight Tuck End Carton",
+      "defaults": true,
+      "size": {
+        "length": 200,
+        "width": 80,
+        "height": 140,
+        "boardThickness": 0.5,
+        "glueFlap": 18
+      },
+      "assembly": {
+        "productionCertified": false,
+        "simplifiedClosure": false,
+        "label": "ลิ้นแยกแล้ว · ต้องทดลองประกอบ",
+        "notes": [
+          "แยกฝาและลิ้นสอดพร้อมแกนพับแล้ว: พรีวิวเป็น rigid insertion ไม่จำลองความยืดหยุ่น แรงเสียดทาน หรือการล็อกจริง",
+          "ติดกาวตะเข็บด้านข้าง แล้วทดสอบลิ้นกับความหนากระดาษจริงก่อนผลิต"
+        ]
+      },
+      "failed": []
+    },
+    {
+      "id": "template:reverse-tuck:v1",
+      "slug": "reverse-tuck-end",
+      "name": "Reverse Tuck End Carton",
+      "defaults": true,
+      "size": {
+        "length": 180,
+        "width": 70,
+        "height": 125,
+        "boardThickness": 0.5,
+        "glueFlap": 18
+      },
+      "assembly": {
+        "productionCertified": false,
+        "simplifiedClosure": false,
+        "label": "ลิ้นแยกแล้ว · ต้องทดลองประกอบ",
+        "notes": [
+          "แยกฝาและลิ้นสอดพร้อมแกนพับแล้ว: พรีวิวเป็น rigid insertion ไม่จำลองความยืดหยุ่น แรงเสียดทาน หรือการล็อกจริง",
+          "ติดกาวตะเข็บด้านข้าง แล้วทดสอบลิ้นกับความหนากระดาษจริงก่อนผลิต"
+        ]
+      },
+      "failed": []
+    },
+    {
+      "id": "template:auto-lock:v1",
+      "slug": "auto-lock-bottom",
+      "name": "Auto-Lock Bottom Carton",
+      "defaults": true,
+      "size": {
+        "length": 170,
+        "width": 80,
+        "height": 130,
+        "boardThickness": 0.5,
+        "glueFlap": 18
+      },
+      "assembly": {
+        "productionCertified": false,
+        "simplifiedClosure": true,
+        "label": "กลไกล็อกยังไม่ครบ",
+        "notes": [
+          "กลไกล็อกก้นยังไม่จำลองครบ: เส้น score ไม่ได้แบ่งแผงย่อยหรือกำหนดการพับ/ติดกาวสำหรับล็อกจริง",
+          "แยกฝาและลิ้นสอดพร้อมแกนพับแล้ว: พรีวิวเป็น rigid insertion ไม่จำลองความยืดหยุ่น แรงเสียดทาน หรือการล็อกจริง",
+          "ติดกาวตะเข็บด้านข้าง แล้วทดสอบลิ้นกับความหนากระดาษจริงก่อนผลิต"
+        ]
+      },
+      "failed": [
+        {
+          "case": "length min",
+          "size": {
+            "length": 40,
+            "width": 80,
+            "height": 130,
+            "boardThickness": 0.5,
+            "glueFlap": 18
+          },
+          "codes": [
+            "SURFACE_CROSSING"
+          ]
+        },
+        {
+          "case": "width max",
+          "size": {
+            "length": 170,
+            "width": 900,
+            "height": 130,
+            "boardThickness": 0.5,
+            "glueFlap": 18
+          },
+          "codes": [
+            "SURFACE_CROSSING"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "template:snap-lock:v1",
+      "slug": "snap-lock-bottom",
+      "name": "Snap-Lock Bottom Carton",
+      "defaults": true,
+      "size": {
+        "length": 165,
+        "width": 75,
+        "height": 120,
+        "boardThickness": 0.5,
+        "glueFlap": 18
+      },
+      "assembly": {
+        "productionCertified": false,
+        "simplifiedClosure": true,
+        "label": "กลไกล็อกยังไม่ครบ",
+        "notes": [
+          "กลไกล็อกก้นยังไม่จำลองครบ: เส้น score ไม่ได้แบ่งแผงย่อยหรือกำหนดการพับ/ติดกาวสำหรับล็อกจริง",
+          "แยกฝาและลิ้นสอดพร้อมแกนพับแล้ว: พรีวิวเป็น rigid insertion ไม่จำลองความยืดหยุ่น แรงเสียดทาน หรือการล็อกจริง",
+          "ติดกาวตะเข็บด้านข้าง แล้วทดสอบลิ้นกับความหนากระดาษจริงก่อนผลิต"
+        ]
+      },
+      "failed": [
+        {
+          "case": "length min",
+          "size": {
+            "length": 40,
+            "width": 75,
+            "height": 120,
+            "boardThickness": 0.5,
+            "glueFlap": 18
+          },
+          "codes": [
+            "SURFACE_CROSSING"
+          ]
+        },
+        {
+          "case": "width max",
+          "size": {
+            "length": 165,
+            "width": 900,
+            "height": 120,
+            "boardThickness": 0.5,
+            "glueFlap": 18
+          },
+          "codes": [
+            "SURFACE_CROSSING"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "template:sleeve:v1",
+      "slug": "simple-sleeve",
+      "name": "Simple Sleeve",
+      "defaults": true,
+      "size": {
+        "length": 210,
+        "width": 55,
+        "height": 120,
+        "boardThickness": 0.5,
+        "glueFlap": 18
+      },
+      "assembly": {
+        "productionCertified": false,
+        "simplifiedClosure": false,
+        "label": "ต้องทดลองประกอบ",
+        "notes": [
+          "ปลอกเปิดหัวท้าย ต้องติดกาวรอยต่อ ไม่ใช่กล่องปิด"
+        ]
+      },
+      "failed": []
+    },
+    {
+      "id": "template:tray:v1",
+      "slug": "simple-tray",
+      "name": "Simple Tray",
+      "defaults": true,
+      "size": {
+        "length": 240,
+        "width": 160,
+        "height": 45,
+        "boardThickness": 0.5,
+        "glueFlap": 18
+      },
+      "assembly": {
+        "productionCertified": false,
+        "simplifiedClosure": false,
+        "label": "ต้องทดลองประกอบ",
+        "notes": [
+          "ต้องทดลองติดกาว/ยึดลิ้นมุมตามวัสดุจริง"
+        ]
+      },
+      "failed": []
+    },
+    {
+      "id": "template:packlib:fefco-0200:v1",
+      "slug": "fefco-0200-half-slotted",
+      "name": "FEFCO 0200 Half Slotted Container",
+      "defaults": true,
+      "size": {
+        "length": 420,
+        "width": 300,
+        "height": 220,
+        "boardThickness": 2,
+        "glueFlap": 28
+      },
+      "assembly": {
+        "productionCertified": false,
+        "simplifiedClosure": false,
+        "label": "ต้องทดลองประกอบ",
+        "notes": [
+          "แบบดัดแปลงตามตระกูลในคลัง ไม่ใช่เส้นต้นฉบับหรือการรับรองตรงตามรหัสมาตรฐาน"
+        ]
+      },
+      "failed": [
+        {
+          "case": "length min",
+          "size": {
+            "length": 40,
+            "width": 300,
+            "height": 220,
+            "boardThickness": 2,
+            "glueFlap": 28
+          },
+          "codes": [
+            "SURFACE_CROSSING"
+          ]
+        },
+        {
+          "case": "width max",
+          "size": {
+            "length": 420,
+            "width": 900,
+            "height": 220,
+            "boardThickness": 2,
+            "glueFlap": 28
+          },
+          "codes": [
+            "SURFACE_CROSSING"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "template:packlib:fefco-0202:v1",
+      "slug": "fefco-0202-slotted-container",
+      "name": "FEFCO 0202 Slotted Container",
+      "defaults": true,
+      "size": {
+        "length": 400,
+        "width": 280,
+        "height": 240,
+        "boardThickness": 2,
+        "glueFlap": 28
+      },
+      "assembly": {
+        "productionCertified": false,
+        "simplifiedClosure": false,
+        "label": "ต้องทดลองประกอบ",
+        "notes": [
+          "แบบดัดแปลงตามตระกูลในคลัง ไม่ใช่เส้นต้นฉบับหรือการรับรองตรงตามรหัสมาตรฐาน",
+          "ต้องติดกาวรอยต่อด้านข้างและยึดฝาด้วยเทป/กาวตามการประกอบจริง"
+        ]
+      },
+      "failed": [
+        {
+          "case": "length min",
+          "size": {
+            "length": 40,
+            "width": 280,
+            "height": 240,
+            "boardThickness": 2,
+            "glueFlap": 28
+          },
+          "codes": [
+            "SURFACE_CROSSING"
+          ]
+        },
+        {
+          "case": "width max",
+          "size": {
+            "length": 400,
+            "width": 900,
+            "height": 240,
+            "boardThickness": 2,
+            "glueFlap": 28
+          },
+          "codes": [
+            "SURFACE_CROSSING"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "template:packlib:fefco-0203:v1",
+      "slug": "fefco-0203-full-overlap",
+      "name": "FEFCO 0203 Full Overlap Container",
+      "defaults": true,
+      "size": {
+        "length": 460,
+        "width": 260,
+        "height": 230,
+        "boardThickness": 2,
+        "glueFlap": 28
+      },
+      "assembly": {
+        "productionCertified": false,
+        "simplifiedClosure": false,
+        "label": "ต้องทดลองประกอบ",
+        "notes": [
+          "แบบดัดแปลงตามตระกูลในคลัง ไม่ใช่เส้นต้นฉบับหรือการรับรองตรงตามรหัสมาตรฐาน",
+          "ต้องติดกาวรอยต่อด้านข้างและยึดฝาด้วยเทป/กาวตามการประกอบจริง"
+        ]
+      },
+      "failed": [
+        {
+          "case": "length min",
+          "size": {
+            "length": 40,
+            "width": 260,
+            "height": 230,
+            "boardThickness": 2,
+            "glueFlap": 28
+          },
+          "codes": [
+            "SURFACE_CROSSING"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "template:packlib:fefco-0204:v1",
+      "slug": "fefco-0204-slotted-container",
+      "name": "FEFCO 0204 Slotted Container",
+      "defaults": true,
+      "size": {
+        "length": 380,
+        "width": 260,
+        "height": 210,
+        "boardThickness": 2,
+        "glueFlap": 28
+      },
+      "assembly": {
+        "productionCertified": false,
+        "simplifiedClosure": false,
+        "label": "ต้องทดลองประกอบ",
+        "notes": [
+          "แบบดัดแปลงตามตระกูลในคลัง ไม่ใช่เส้นต้นฉบับหรือการรับรองตรงตามรหัสมาตรฐาน",
+          "ต้องติดกาวรอยต่อด้านข้างและยึดฝาด้วยเทป/กาวตามการประกอบจริง"
+        ]
+      },
+      "failed": [
+        {
+          "case": "length min",
+          "size": {
+            "length": 40,
+            "width": 260,
+            "height": 210,
+            "boardThickness": 2,
+            "glueFlap": 28
+          },
+          "codes": [
+            "SURFACE_CROSSING"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "template:packlib:fefco-0205:v1",
+      "slug": "fefco-0205-overlap-container",
+      "name": "FEFCO 0205 Overlap Container",
+      "defaults": true,
+      "size": {
+        "length": 360,
+        "width": 250,
+        "height": 200,
+        "boardThickness": 2,
+        "glueFlap": 28
+      },
+      "assembly": {
+        "productionCertified": false,
+        "simplifiedClosure": false,
+        "label": "ต้องทดลองประกอบ",
+        "notes": [
+          "แบบดัดแปลงตามตระกูลในคลัง ไม่ใช่เส้นต้นฉบับหรือการรับรองตรงตามรหัสมาตรฐาน",
+          "ต้องติดกาวรอยต่อด้านข้างและยึดฝาด้วยเทป/กาวตามการประกอบจริง"
+        ]
+      },
+      "failed": [
+        {
+          "case": "length min",
+          "size": {
+            "length": 40,
+            "width": 250,
+            "height": 200,
+            "boardThickness": 2,
+            "glueFlap": 28
+          },
+          "codes": [
+            "SURFACE_CROSSING"
+          ]
+        },
+        {
+          "case": "width max",
+          "size": {
+            "length": 360,
+            "width": 900,
+            "height": 200,
+            "boardThickness": 2,
+            "glueFlap": 28
+          },
+          "codes": [
+            "SURFACE_CROSSING"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "template:packlib:fefco-0206:v1",
+      "slug": "fefco-0206-full-overlap-bottom",
+      "name": "FEFCO 0206 Full-Overlap Bottom",
+      "defaults": true,
+      "size": {
+        "length": 440,
+        "width": 290,
+        "height": 245,
+        "boardThickness": 2,
+        "glueFlap": 28
+      },
+      "assembly": {
+        "productionCertified": false,
+        "simplifiedClosure": false,
+        "label": "ต้องทดลองประกอบ",
+        "notes": [
+          "แบบดัดแปลงตามตระกูลในคลัง ไม่ใช่เส้นต้นฉบับหรือการรับรองตรงตามรหัสมาตรฐาน",
+          "ต้องติดกาวรอยต่อด้านข้างและยึดฝาด้วยเทป/กาวตามการประกอบจริง"
+        ]
+      },
+      "failed": [
+        {
+          "case": "length min",
+          "size": {
+            "length": 40,
+            "width": 290,
+            "height": 245,
+            "boardThickness": 2,
+            "glueFlap": 28
+          },
+          "codes": [
+            "SURFACE_CROSSING"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "template:packlib:patisserie-b4022:v1",
+      "slug": "patisserie-box-b4022",
+      "name": "Patisserie Box B4022",
+      "defaults": true,
+      "size": {
+        "length": 220,
+        "width": 110,
+        "height": 85,
+        "boardThickness": 0.5,
+        "glueFlap": 18
+      },
+      "assembly": {
+        "productionCertified": false,
+        "simplifiedClosure": false,
+        "label": "ลิ้นแยกแล้ว · ต้องทดลองประกอบ",
+        "notes": [
+          "แยกฝาและลิ้นสอดพร้อมแกนพับแล้ว: พรีวิวเป็น rigid insertion ไม่จำลองความยืดหยุ่น แรงเสียดทาน หรือการล็อกจริง",
+          "ติดกาวตะเข็บด้านข้าง แล้วทดสอบลิ้นกับความหนากระดาษจริงก่อนผลิต",
+          "แบบดัดแปลงตามตระกูลในคลัง ไม่ใช่เส้นต้นฉบับหรือการรับรองตรงตามรหัสมาตรฐาน"
+        ]
+      },
+      "failed": []
+    },
+    {
+      "id": "template:packlib:patisserie-f2060:v1",
+      "slug": "patisserie-box-f2060",
+      "name": "Patisserie Box F2060",
+      "defaults": true,
+      "size": {
+        "length": 190,
+        "width": 105,
+        "height": 95,
+        "boardThickness": 0.5,
+        "glueFlap": 18
+      },
+      "assembly": {
+        "productionCertified": false,
+        "simplifiedClosure": true,
+        "label": "กลไกล็อกยังไม่ครบ",
+        "notes": [
+          "กลไกล็อกก้นยังไม่จำลองครบ: เส้น score ไม่ได้แบ่งแผงย่อยหรือกำหนดการพับ/ติดกาวสำหรับล็อกจริง",
+          "แยกฝาและลิ้นสอดพร้อมแกนพับแล้ว: พรีวิวเป็น rigid insertion ไม่จำลองความยืดหยุ่น แรงเสียดทาน หรือการล็อกจริง",
+          "ติดกาวตะเข็บด้านข้าง แล้วทดสอบลิ้นกับความหนากระดาษจริงก่อนผลิต",
+          "แบบดัดแปลงตามตระกูลในคลัง ไม่ใช่เส้นต้นฉบับหรือการรับรองตรงตามรหัสมาตรฐาน"
+        ]
+      },
+      "failed": [
+        {
+          "case": "length min",
+          "size": {
+            "length": 40,
+            "width": 105,
+            "height": 95,
+            "boardThickness": 0.5,
+            "glueFlap": 18
+          },
+          "codes": [
+            "SURFACE_CROSSING"
+          ]
+        },
+        {
+          "case": "width max",
+          "size": {
+            "length": 190,
+            "width": 900,
+            "height": 95,
+            "boardThickness": 0.5,
+            "glueFlap": 18
+          },
+          "codes": [
+            "SURFACE_CROSSING"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "template:packlib:patisserie-0426:v1",
+      "slug": "patisserie-box-fefco-0426",
+      "name": "Patisserie Box FEFCO 0426",
+      "defaults": true,
+      "size": {
+        "length": 260,
+        "width": 190,
+        "height": 65,
+        "boardThickness": 0.5,
+        "glueFlap": 18
+      },
+      "assembly": {
+        "productionCertified": false,
+        "simplifiedClosure": false,
+        "label": "ต้องทดลองประกอบ",
+        "notes": [
+          "แบบดัดแปลงตามตระกูลในคลัง ไม่ใช่เส้นต้นฉบับหรือการรับรองตรงตามรหัสมาตรฐาน"
+        ]
+      },
+      "failed": []
+    },
+    {
+      "id": "template:packlib:patisserie-0217:v1",
+      "slug": "patisserie-box-fefco-0217",
+      "name": "Patisserie Box FEFCO 0217",
+      "defaults": true,
+      "size": {
+        "length": 240,
+        "width": 170,
+        "height": 55,
+        "boardThickness": 0.5,
+        "glueFlap": 18
+      },
+      "assembly": {
+        "productionCertified": false,
+        "simplifiedClosure": false,
+        "label": "ต้องทดลองประกอบ",
+        "notes": [
+          "แบบดัดแปลงตามตระกูลในคลัง ไม่ใช่เส้นต้นฉบับหรือการรับรองตรงตามรหัสมาตรฐาน"
+        ]
+      },
+      "failed": []
+    },
+    {
+      "id": "template:faceted:triangle-sleeve:v1",
+      "slug": "triangle-sleeve",
+      "name": "Triangular presentation sleeve",
+      "defaults": true,
+      "size": {
+        "length": 180,
+        "width": 120,
+        "height": 130,
+        "boardThickness": 0.5,
+        "glueFlap": 12
+      },
+      "assembly": {
+        "productionCertified": false,
+        "simplifiedClosure": false,
+        "label": "ต้องทดลองประกอบ",
+        "notes": [
+          "ปลอกเปิดหัวท้าย ต้องติดกาวรอยต่อ ไม่ใช่กล่องปิด"
+        ]
+      },
+      "failed": []
+    },
+    {
+      "id": "template:faceted:hexagon-sleeve:v1",
+      "slug": "hexagon-sleeve",
+      "name": "Six-sided gift sleeve",
+      "defaults": true,
+      "size": {
+        "length": 180,
+        "width": 120,
+        "height": 130,
+        "boardThickness": 0.5,
+        "glueFlap": 12
+      },
+      "assembly": {
+        "productionCertified": false,
+        "simplifiedClosure": false,
+        "label": "ต้องทดลองประกอบ",
+        "notes": [
+          "ปลอกเปิดหัวท้าย ต้องติดกาวรอยต่อ ไม่ใช่กล่องปิด"
+        ]
+      },
+      "failed": []
+    },
+    {
+      "id": "template:faceted:octagon-sleeve:v1",
+      "slug": "octagon-sleeve",
+      "name": "Eight-sided presentation sleeve",
+      "defaults": true,
+      "size": {
+        "length": 180,
+        "width": 120,
+        "height": 130,
+        "boardThickness": 0.5,
+        "glueFlap": 12
+      },
+      "assembly": {
+        "productionCertified": false,
+        "simplifiedClosure": false,
+        "label": "ต้องทดลองประกอบ",
+        "notes": [
+          "ปลอกเปิดหัวท้าย ต้องติดกาวรอยต่อ ไม่ใช่กล่องปิด"
+        ]
+      },
+      "failed": [
+        {
+          "case": "width min",
+          "size": {
+            "length": 180,
+            "width": 30,
+            "height": 130,
+            "boardThickness": 0.5,
+            "glueFlap": 12
+          },
+          "codes": [
+            "SURFACE_CROSSING"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "template:faceted:octagon-tray:v1",
+      "slug": "octagon-tray",
+      "name": "Octagonal taped tray",
+      "defaults": true,
+      "size": {
+        "length": 180,
+        "width": 120,
+        "height": 35,
+        "boardThickness": 0.5,
+        "glueFlap": 12
+      },
+      "assembly": {
+        "productionCertified": false,
+        "simplifiedClosure": false,
+        "label": "ต้องทดลองประกอบ",
+        "notes": [
+          "ถาดต้องติดเทปที่มุม ไม่ใช่ถาดล็อกตัวเอง"
+        ]
+      },
+      "failed": []
+    }
+  ]
+}

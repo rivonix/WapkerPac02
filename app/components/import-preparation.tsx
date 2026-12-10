@@ -1,0 +1,14 @@
+'use client';
+export default function ImportPreparation({onExample,busy}:{onExample:()=>void;busy:boolean}){
+ return <section className="import-preparation" aria-labelledby="import-preparation-title">
+  <h2 id="import-preparation-title">เตรียมเส้นอย่างไรให้ระบบอ่านตรงกัน</h2>
+  <ol><li><b>ตั้งขนาดจริง 1:1 เป็นมิลลิเมตร</b><p>SVG ระบุ width / height เป็น mm และตั้ง viewBox ให้ตรงขนาดหน้าเอกสาร ส่วน DXF ตั้งหน่วยเป็น millimeters ถ้าไฟล์ไม่ระบุหน่วย ระบบจะขอให้เลือกก่อนอ่านระยะ</p></li>
+  <li><b>แยกกลุ่มหรือ Layer ตามหน้าที่ของเส้น</b><p>ใช้ชื่อ <code>CUT</code> สำหรับตัด, <code>CREASE</code> สำหรับพับ และ <code>PERF</code> สำหรับปรุ ชื่อกลุ่มสำคัญกว่าสี ถ้าไม่พบชื่อที่รู้จัก ระบบจะจัดเป็นเส้นช่วยและแจ้งให้ตรวจ</p></li>
+  <li><b>ตรวจทางเดินเส้นก่อนบันทึก</b><p>ขอบตัดแต่ละชิ้นต้องต่อกัน ไม่มีเส้นซ้ำหรือช่องว่าง เส้นพับอยู่ระหว่างแผงที่ติดกัน เก็บเส้นโค้งเป็นเวกเตอร์ และแยกลายพิมพ์กับตัวบอกขนาดออกจากกลุ่มเส้นตัด</p></li></ol>
+  <div className="import-example-actions"><button disabled={busy} onClick={onExample}>ลองวิเคราะห์ไฟล์ตัวอย่าง</button><a href="/api/import/examples?format=svg" download>ดาวน์โหลดตัวอย่าง SVG 1:1</a><a href="/api/import/examples?format=dxf" download>ดาวน์โหลดตัวอย่าง DXF 1:1</a></div>
+  <p className="import-example-note">ตัวอย่างใช้โครงสร้าง Mailer ของระบบ เปิดดูเส้นตัด เส้นพับ และรอยบากโค้งได้ ต้องทดลองกระดาษจริงก่อนผลิต</p>
+  <details><summary>ตัวอย่างชื่อกลุ่ม SVG และค่าหน่วย</summary><pre>{'<svg width="200mm" height="100mm" viewBox="0 0 200 100">\n  <g id="CUT" fill="none" stroke="black">\n    <path d="M 10 10 H 190 V 90 H 10 Z"/>\n  </g>\n  <g id="CREASE" fill="none" stroke="red" stroke-dasharray="3 2">\n    <path d="M 100 10 V 90"/>\n  </g>\n</svg>'}</pre><p>ตัวอย่างโค้ดนี้เป็นแผ่นสอนแยกเส้น 180 × 80 mm มีแนวพับตรงกลาง ไม่ใช่กล่องพร้อมผลิต ไฟล์ Mailer ด้านบนมีโครงสร้างเต็มสำหรับศึกษาต่อ</p></details>
+  <details><summary>ชนิดเส้นที่อ่านได้ และสิ่งที่ต้องแปลงก่อนนำเข้า</summary><p>SVG อ่าน line, polyline, polygon, path, circle และ ellipse รวมกลุ่มและ transform รูปสี่เหลี่ยม rect ให้แปลงเป็น path ก่อน ไม่ใช้ภาพสแกนหรือ PNG แทนเส้นเวกเตอร์</p><p>DXF ใช้ไฟล์ข้อความ (ASCII): LINE, ARC, CIRCLE, LWPOLYLINE, POLYLINE, ELLIPSE และ SPLINE แบบ cubic Bézier ที่รองรับ เส้นต้องอยู่บนระนาบ XY ไม่มีความกว้าง polyline ส่วน BLOCK / INSERT, เส้น 3D และ spline แบบอื่นควรแปลงเป็นเส้นที่รองรับก่อน ระบบจะแจ้งรายการที่ยังไม่อ่าน</p><p>เอา clipping mask, symbol และ use ออกให้เป็นเส้นจริง อย่าแปลง stroke เป็นเส้นขอบคู่ เพราะระบบต้องการทางเดินใบมีดเพียงเส้นเดียว การอ่านเส้นได้ยังไม่ยืนยันทิศพับ คู่กาว หรือลิ้นล็อก</p></details>
+  <details><summary>ต้องเตรียมอะไรเพิ่มถ้าต้องการขึ้น 3D</summary><p>ระบุขนาด L / W / H, ความหนากระดาษที่วัดจริง, ชื่อแผง, แกนและทิศพับ, มุมและลำดับพับ, คู่ลิ้นกาว/ลิ้นล็อก พร้อมภาพประกอบหรือวิธีประกอบ หน้า Import ตอนนี้วิเคราะห์เส้น 2D ยังไม่ได้สร้างข้อมูลเหล่านี้ให้อัตโนมัติ</p></details>
+ </section>;
+}

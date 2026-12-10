@@ -1,0 +1,70 @@
+[
+  {
+    "date": "2026-11-09",
+    "mode": "redesign",
+    "scope": "app",
+    "depth": "full within locked system",
+    "theme": "Paper workbench",
+    "screen": "Six-family catalog with real OPD images and independent closed/open/dieline controls",
+    "shape": "existing catalog",
+    "hero": "not applicable to Operate screen",
+    "nav": "existing three primary routes",
+    "footer": "qualification and legacy research",
+    "signature": "actual folded package and its cutting outline",
+    "material": "our own OPDs and renderer",
+    "audit": {
+      "independentReview": "four material fixes resolved, scoped ship",
+      "report": "docs/audits/core-catalog-acceptance-2026-11-09.md",
+      "openReflex": 0,
+      "warnings": 10,
+      "waived": 1,
+      "floor": 0
+    },
+    "prompt": "Curate old templates, qualify six initial families, improve previews and catalog using REA/Impeccable/Hallmark, preserve old projects."
+  },
+  {
+    "date": "2026-11-08",
+    "mode": "redesign",
+    "depth": "full",
+    "scope": "app",
+    "theme": "Paper workbench — user-confirmed light paper, dark ink, deep green",
+    "shape": "app catalog and shared CAD workbench",
+    "axes": "warm neutral surfaces / Thai-capable sans / restrained green",
+    "hero": "not applicable to an app screen",
+    "nav": "three task routes, expert tools in native disclosure",
+    "footer": "qualification, legacy collection and physical coupon links",
+    "imagery": "actual OPD fold diagrams and original source-reference images",
+    "photos": [],
+    "entry": "choose a primary template or resume a saved project",
+    "fingerprint": "readiness scopes with real stock-volume thumbnails and small dieline insets",
+    "sections": [
+      "task heading",
+      "readiness scopes",
+      "search and categories",
+      "paginated models",
+      "qualification links"
+    ],
+    "signature": "real folded stock beside explicit prototype/reference status",
+    "waived": [
+      {
+        "gate": "39b",
+        "reason": "The tall anchor is an intentionally full-card navigation target, not a command button. Its actual role and accessible name remain links."
+      }
+    ],
+    "answered": [
+      "Accent selector and primary-recipe warnings refer to separate app states, not simultaneous viewport fills.",
+      "Shared material controls intentionally keep one visual recipe.",
+      "Source reference images are lazy; the primary library LCP uses inline geometry.",
+      "Heading and visible 100% badge changes are deliberate, recorded in source comments and the audit."
+    ],
+    "audit": {
+      "floor": 0,
+      "reflex": 1,
+      "warnings": 12,
+      "exitCode": 1,
+      "manualDisposition": "docs/audits/workbench-redesign-2026-11-08.md",
+      "independentReview": false
+    },
+    "prompt": "Install the requested design skills, simplify WapkerPac navigation and readiness organization, improve real box previews, and preserve dielines, fold mechanics and exports."
+  }
+]

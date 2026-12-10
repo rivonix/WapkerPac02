@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-08",
+  "mode": "redesign",
+  "scope": "app",
+  "depth": "full",
+  "userDirection": "light paper, dark ink, deep green",
+  "preserved": [
+    "canonical mm geometry",
+    "fold algorithms",
+    "manufacturing/export gates",
+    "project APIs",
+    "all routes and expert tools",
+    "test hooks and primary pagination"
+  ],
+  "introduced": [
+    "shared workbench visual layer",
+    "catalog scopes and metadata-only references",
+    "URL filters",
+    "real stock thumbnails",
+    "phone scope grid and category selector"
+  ],
+  "files": {
+    "edit": [
+      "app/components/library-client.tsx",
+      "app/components/app-header.tsx",
+      "app/components/template-preview.tsx",
+      "app/components/ready-template-card.tsx",
+      "app/components/engineering-client.tsx",
+      "app/layout.tsx",
+      "app/library/page.tsx"
+    ],
+    "create": [
+      "app/workbench.css",
+      "packages/library/server/catalog-page.ts",
+      "packages/library/src/catalog-page.ts",
+      "app/api/library/catalog/route.ts",
+      "packages/folding/src/thumbnail.ts"
+    ],
+    "delete": []
+  },
+  "sourceEvidence": [
+    "AGENTS.md",
+    "packages/geometry/src/model-readiness.ts",
+    "packages/library/server/ready-page.ts",
+    "app/components/editor-client.tsx",
+    "app/components/quick-view-client.tsx"
+  ]
+}

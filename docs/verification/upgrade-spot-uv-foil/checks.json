@@ -1,0 +1,59 @@
+{
+  "date": "2026-10-19",
+  "environment": {
+    "node": "24.19.0",
+    "platform": "linux",
+    "three": "0.180.0"
+  },
+  "baseline": {
+    "exit_code": 0,
+    "tests": 200,
+    "passed": 200,
+    "failed": 0
+  },
+  "unit": {
+    "exit_code": 0,
+    "tests": 216,
+    "passed": 216,
+    "failed": 0
+  },
+  "typecheck": {
+    "exit_code": 0
+  },
+  "lint": {
+    "exit_code": 0,
+    "errors": 0,
+    "warnings": 1,
+    "existing_warning": "collection-review.tsx @next/next/no-img-element"
+  },
+  "build": {
+    "exit_code": 0,
+    "advisories": [
+      "chunk exceeds 500 kB",
+      "vinext route classification incomplete"
+    ]
+  },
+  "e2e_discovery": {
+    "exit_code": 0,
+    "tests": 39,
+    "files": 18,
+    "executed": false
+  },
+  "browser_acceptance": {
+    "executed": false,
+    "status": "PENDING_LOCAL_CODEX",
+    "reason": "No permitted browser-control workflow in managed preparation environment"
+  },
+  "synthetic_cpu_bake": {
+    "surfaces": 26,
+    "pixels": 4180128,
+    "milliseconds": 1258,
+    "runs": 1,
+    "mask": "1x1 white",
+    "artwork": false,
+    "browser_or_gpu": false
+  },
+  "remote_writes": false,
+  "dependency_changes": false,
+  "database_migrations": false
+}
